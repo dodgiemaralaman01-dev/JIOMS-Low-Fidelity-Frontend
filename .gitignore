@@ -1,0 +1,22 @@
+# Build output
+**/build/
+**/dist/
+
+# Flutter and Dart
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub-cache/
+**/.pub/
+**/coverage/
+
+# Node dependencies
+**/node_modules/
+
+# IDE and local files
+.idea/
+.vscode/
+*.iml
+*.log
+.DS_Store
